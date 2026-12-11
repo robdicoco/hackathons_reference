@@ -10,7 +10,7 @@
   "dependencies": {
     "axios": "^1.6.5",
     "mirotone": "5",
-    "pdfjs-dist": "^4.0.379",
+    "pdfjs-dist": "^4.10.38",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
